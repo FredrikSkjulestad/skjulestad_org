@@ -69,9 +69,3 @@ export const SKILLS = {
 export const FILES = [
   { name: "English - Resume", sub: "Full résumé in English (PDF).", kind: "PDF", size: "341 KB", date: "Apr 2026", href: "/files/CV-Fredrik-Gunder-Skjulestad.pdf" },
 ];
-
-export const ISSUES = [
-  { no: "№ 003", title: "A first term at IndEcon", sub: "Notes from starting on the Industrial Economics programme at NTNU.", date: "Apr 2026" },
-  { no: "№ 002", title: "Drums, teaching, and listening harder", sub: "What I've learned from teaching drums one-on-one for two years.", date: "Feb 2026" },
-  { no: "№ 001", title: "Welcome", sub: "A short note on why this site exists and what I plan to write here.", date: "Jan 2026" },
-];

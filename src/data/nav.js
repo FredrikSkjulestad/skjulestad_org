@@ -5,7 +5,6 @@ export const NAV = [
   { id: "about", label: "About", href: "/about" },
   { id: "projects", label: "Projects", href: "/projects" },
   { id: "files", label: "Files", href: "/files" },
-  { id: "newsletter", label: "Newsletter", href: "/newsletter" },
 ];
 
 export const SCREEN_LABELS = {
@@ -13,5 +12,4 @@ export const SCREEN_LABELS = {
   "/about": "02 about",
   "/projects": "03 projects",
   "/files": "04 files",
-  "/newsletter": "05 newsletter",
 };
